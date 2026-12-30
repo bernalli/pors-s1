@@ -90,7 +90,6 @@ jobs:
         run: |
           cargo fetch --locked
           cargo fmt --check
-          cargo test --offline --locked --lib
           cargo clippy --offline --locked --all-targets -- -D warnings
           cargo test --offline --locked --release
 
@@ -168,6 +167,7 @@ jobs:
       - run: make CC="${{ matrix.cc }}" sanitize
 
   make-check:
+    needs: [swift, rust-offchain]
     runs-on: ${{ matrix.os }}
     timeout-minutes: 60
     strategy:

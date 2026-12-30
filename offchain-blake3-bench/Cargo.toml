@@ -1,0 +1,11 @@
+[package]
+name = "offchain-blake3-bench"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.88"
+license = "MIT"
+authors = ["Samuele Martinalli (@bernalli)"]
+
+[profile.release]
+codegen-units = 1
+opt-level = 3

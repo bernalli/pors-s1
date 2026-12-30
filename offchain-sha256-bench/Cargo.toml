@@ -1,0 +1,13 @@
+[package]
+name = "pors-s1-offchain-bench"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.88"
+license = "MIT"
+authors = ["Samuele Martinalli (@bernalli)"]
+publish = false
+
+[dependencies]
+
+[profile.release]
+codegen-units = 1

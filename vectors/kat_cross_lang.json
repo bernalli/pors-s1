@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "hashes": {
+    "keccak256": [
+      {"id": "empty", "input": {"hex": ""}, "output": "c5d2460186f7233c927e7db2dcc703c0e500b653ca82273b7bfad8045d85a470"},
+      {"id": "abc", "input": {"hex": "616263"}, "output": "4e03657aea45a94fc7d47ba826c8d667c0d1e6e33a64a036ec44f58fa12d6c45"},
+      {"id": "zero-135", "input": {"repeat": [0, 135]}, "output": "29e3704feeca7fb9ba229f0fa04d9b36449cf3ad6e1d85d9cfff3a10df9abc3e"},
+      {"id": "zero-136", "input": {"repeat": [0, 136]}, "output": "3a5912a7c5faa06ee4fe906253e339467a9ce87d533c65be3c15cb231cdb25f9"},
+      {"id": "zero-137", "input": {"repeat": [0, 137]}, "output": "bee7fbb405cb0d91a8775e338c4a5e4b5d6b2d051f687fa942043cffdc73bd28"}
+    ],
+    "sha256": [
+      {"id": "empty", "input": {"hex": ""}, "output": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"},
+      {"id": "abc", "input": {"hex": "616263"}, "output": "ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad"},
+      {"id": "nist-56", "input": {"hex": "6162636462636465636465666465666765666768666768696768696a68696a6b696a6b6c6a6b6c6d6b6c6d6e6c6d6e6f6d6e6f706e6f7071"}, "output": "248d6a61d20638b8e5c026930c3e6039a33ce45964ff2167f6ecedd419db06c1"},
+      {"id": "million-a", "input": {"repeat": [97, 1000000]}, "output": "cdc76e5c9914fb9281a1c7e284d73e67f1809a48a497200e046d39ccc7112cd0"}
+    ],
+    "blake3": [
+      {"id": "official-0", "input": {"mod251": 0}, "output": "af1349b9f5f9a1a6a0404dea36dcc9499bcb25c9adc112b7cc9a93cae41f3262e00f03e7b69af26b7faaf09fcd333050338ddfe085b8cc869ca98b206c08243a26f5487789e8f660afe6c99ef9e0c52b92e7393024a80459cf91f476f9ffdbda7001c22e159b402631f277ca96f2defdf1078282314e763699a31c5363165421cce14d"},
+      {"id": "official-1", "input": {"mod251": 1}, "output": "2d3adedff11b61f14c886e35afa036736dcd87a74d27b5c1510225d0f592e213"},
+      {"id": "official-64", "input": {"mod251": 64}, "output": "4eed7141ea4a5cd4b788606bd23f46e212af9cacebacdc7d1f4c6dc7f2511b98"},
+      {"id": "official-65", "input": {"mod251": 65}, "output": "de1e5fa0be70df6d2be8fffd0e99ceaa8eb6e8c93a63f2d8d1c30ecb6b263dee"},
+      {"id": "official-1024", "input": {"mod251": 1024}, "output": "42214739f095a406f3fc83deb889744ac00df831c10daa55189b5d121c855af7"},
+      {"id": "official-1025", "input": {"mod251": 1025}, "output": "d00278ae47eb27b34faecf67b4fe263f82d5412916c1ffd97c8cb7fb814b8444"},
+      {"id": "official-2048", "input": {"mod251": 2048}, "output": "e776b6028c7cd22a4d0ba182a8bf62205d2ef576467e838ed6f2529b85fba24a"}
+    ]
+  },
+  "fixtures": {
+    "pors_s1_kats.json": {
+      "sha256": "52cf550a761b2b88308e51dcc73818f78eaf26955ca9cdc87ebac07c7d8d6228",
+      "profiles": ["S1-20-160", "S1-20-134", "S1-16-128"],
+      "actions": ["call", "rekey"]
+    },
+    "pors_s1_bad_rekey_kats.json": {
+      "sha256": "9726b43a3296c3b6aaff5d8b6189c2f57c5367dcfcb03754280ec03269522469",
+      "cases": ["duplicate_root", "duplicate_key_tag", "bad_slot_parity", "nonzero_root_padding"]
+    }
+  }
+}

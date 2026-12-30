@@ -1,0 +1,15 @@
+# Requires gitleaks 8.25 or later for [[allowlists]].
+# All default rules stay enabled. Only public test data is exempt.
+
+title = "PORS-S1 gitleaks configuration"
+
+[extend]
+useDefault = true
+
+# Exact public seeds for signing slots 0 and 3, also used in tests.
+[[allowlists]]
+description = "Public test fixture seeds"
+regexes = [
+    '''^(?:0x)?5154575a5d606366696c6f7275787b7e8184878a8d909396999c9fa2a5a8abae$''',
+    '''^(?:0x)?a8abaeb1b4b7babdc0c3c6c9cccfd2d5d8dbdee1e4e7eaedf0f3f6f9fcff0205$''',
+]

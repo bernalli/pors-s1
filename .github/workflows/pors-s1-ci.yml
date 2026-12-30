@@ -1,0 +1,204 @@
+name: PORS-S1 CI
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  # On main, in-progress runs finish, but a newer push can replace a pending run.
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+env:
+  RUSTUP_TOOLCHAIN: '1.100.1'
+
+jobs:
+  python-dp:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@a309ff8b426b58ec0e2a45f0f869d46889d02405 # v6.2.0
+        with:
+          python-version: '3.12.10'
+      - name: Install lint and test dependencies
+        run: |
+          python -m pip install ruff==0.16.1 pycryptodome==3.24.1 \
+            pytest==9.1.1 iniconfig==2.3.1 packaging==26.3 pluggy==1.7.0 pygments==2.21.0
+      - run: ruff check --no-cache scripts contracts/bench_anvil.py contracts/bench_v2_anvil.py
+      - run: python -m pytest scripts -q
+      - run: python scripts/check_pors_s1_hygiene.py
+      - run: python3 scripts/render_benchmarks_md.py --check
+
+  rust-ref:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    defaults:
+      run:
+        working-directory: rust
+    steps:
+      - uses: actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5
+        with:
+          persist-credentials: false
+      - name: Install Rust, rustfmt and Clippy
+        run: rustup toolchain install "$RUSTUP_TOOLCHAIN" --profile minimal --component rustfmt --component clippy
+      - run: cargo fmt --check
+      - run: cargo clippy --locked --all-targets -- -D warnings
+      - run: cargo test --locked --lib octopus::tests
+      - run: cargo test --release --locked
+      - name: Compare one- and four-worker KAT bytes with the checked-in vectors
+        run: |
+          cargo run --locked --release -- --gen-kats "$RUNNER_TEMP/pors-s1-kats-1.json" 1
+          cargo run --locked --release -- --gen-kats "$RUNNER_TEMP/pors-s1-kats-4.json" 4
+          cmp ../vectors/pors_s1_kats.json "$RUNNER_TEMP/pors-s1-kats-1.json"
+          cmp ../vectors/pors_s1_kats.json "$RUNNER_TEMP/pors-s1-kats-4.json"
+          cargo run --locked --release -- --gen-v2-kats "$RUNNER_TEMP/pors-s1-v2-kats.json"
+          cmp ../vectors/pors_s1_v2_kats.json "$RUNNER_TEMP/pors-s1-v2-kats.json"
+          cargo run --locked --release -- --gen-extensions-kats "$RUNNER_TEMP/pors-s1-extensions-kats.json"
+          cmp ../vectors/pors_s1_extensions_kats.json "$RUNNER_TEMP/pors-s1-extensions-kats.json"
+
+  rust-offchain:
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 20
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, macos-15]
+        crate: [offchain-sha256-bench, offchain-blake3-bench, offchain-v2-bench]
+    defaults:
+      run:
+        working-directory: ${{ matrix.crate }}
+    steps:
+      - uses: actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5
+        with:
+          persist-credentials: false
+      - name: Install Rust, rustfmt and Clippy
+        run: rustup toolchain install "$RUSTUP_TOOLCHAIN" --profile minimal --component rustfmt --component clippy
+      - if: matrix.crate != 'offchain-v2-bench'
+        run: cargo test --release --locked
+      - if: matrix.crate != 'offchain-v2-bench'
+        run: cargo clippy --locked --all-targets -- -D warnings
+      - name: Format, lint and test off-chain v2
+        if: matrix.crate == 'offchain-v2-bench'
+        run: |
+          cargo fetch --locked
+          cargo fmt --check
+          cargo test --offline --locked --lib
+          cargo clippy --offline --locked --all-targets -- -D warnings
+          cargo test --offline --locked --release
+
+  solidity:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    defaults:
+      run:
+        working-directory: contracts
+    steps:
+      - uses: actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5
+        with:
+          persist-credentials: false
+      - uses: foundry-rs/foundry-toolchain@dba66c27052e63476d886f22216e119ba7e615bf # v1.9.2
+        with:
+          version: v1.7.1
+          cache: false
+      - name: Build and test Prague
+        run: |
+          forge build
+          forge test
+      - name: Build and test Osaka
+        env:
+          FOUNDRY_CONFIG: foundry.osaka.toml
+        run: |
+          forge build
+          forge test
+      - run: python3 -B check_runtime.py
+      - run: python3 -B -m unittest -v test_bench_anvil
+      - run: python3 -B bench_anvil.py --no-build
+      - run: python3 -B bench_v2_anvil.py
+
+  swift:
+    runs-on: macos-15
+    timeout-minutes: 15
+    env:
+      DEVELOPER_DIR: /Applications/Xcode_16.4.app/Contents/Developer
+    defaults:
+      run:
+        working-directory: iphone-pors-s1-bench
+    steps:
+      - uses: actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5
+        with:
+          persist-credentials: false
+      - run: swift test
+      - run: swift build -c release
+      - name: Install Rust for KAT verification
+        run: rustup toolchain install "$RUSTUP_TOOLCHAIN" --profile minimal
+      - uses: foundry-rs/foundry-toolchain@dba66c27052e63476d886f22216e119ba7e615bf # v1.9.2
+        with:
+          version: v1.7.1
+          cache: false
+      - run: cargo fetch --locked --manifest-path ../rust/Cargo.toml
+      - name: Install pinned solc for offline KAT verification
+        working-directory: contracts
+        run: forge build --skip test
+      - name: Verify all cross-language KATs
+        working-directory: .
+        run: python3 scripts/verify_cross_lang_kats.py --check --offline
+
+  c99:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        cc: [gcc, clang]
+    defaults:
+      run:
+        working-directory: reference_c
+    steps:
+      - uses: actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5
+        with:
+          persist-credentials: false
+      - run: make CC="${{ matrix.cc }}" test
+      - run: make CC="${{ matrix.cc }}" sanitize
+
+  make-check:
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, macos-15]
+    steps:
+      - uses: actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@a309ff8b426b58ec0e2a45f0f869d46889d02405 # v6.2.0
+        with:
+          python-version: '3.12.10'
+      - name: Install lint and test dependencies
+        run: |
+          python -m pip install ruff==0.16.1 pycryptodome==3.24.1 \
+            pytest==9.1.1 iniconfig==2.3.1 packaging==26.3 pluggy==1.7.0 pygments==2.21.0
+      - name: Install Rust, rustfmt and Clippy
+        run: rustup toolchain install "$RUSTUP_TOOLCHAIN" --profile minimal --component rustfmt --component clippy
+      - uses: foundry-rs/foundry-toolchain@dba66c27052e63476d886f22216e119ba7e615bf # v1.9.2
+        with:
+          version: v1.7.1
+          cache: false
+      - name: Select Xcode
+        if: runner.os == 'macOS'
+        run: echo 'DEVELOPER_DIR=/Applications/Xcode_16.4.app/Contents/Developer' >> "$GITHUB_ENV"
+      - name: Fetch locked dependencies for offline checks
+        run: |
+          for crate in rust offchain-sha256-bench offchain-blake3-bench offchain-v2-bench; do
+            cargo fetch --locked --manifest-path "$crate/Cargo.toml"
+          done
+      - working-directory: contracts
+        run: forge build --skip test
+      - run: make check

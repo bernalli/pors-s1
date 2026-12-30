@@ -1,0 +1,1421 @@
+{
+  "schema_version": 2,
+  "evm_v2": {
+    "rows": [
+      {
+        "profile": "S1-20-160-V2",
+        "op": "CALL_t0",
+        "hardfork": "prague",
+        "calldata_bytes": 7064,
+        "nonzero_bytes_N": 7036,
+        "zero_bytes_Z": 28,
+        "tokens_T": 28172,
+        "exec_gas_E": 148213,
+        "headroom_6T_minus_E": 20819,
+        "receipt_gas_used": 302720,
+        "floor_binds": true,
+        "eip7623_floor": 302720,
+        "six_T": 169032,
+        "matches_eip7623_model": true
+      },
+      {
+        "profile": "S1-20-160-V2",
+        "op": "CALL_t4",
+        "hardfork": "prague",
+        "calldata_bytes": 6904,
+        "nonzero_bytes_N": 6876,
+        "zero_bytes_Z": 28,
+        "tokens_T": 27532,
+        "exec_gas_E": 152390,
+        "headroom_6T_minus_E": 12802,
+        "receipt_gas_used": 296320,
+        "floor_binds": true,
+        "eip7623_floor": 296320,
+        "six_T": 165192,
+        "matches_eip7623_model": true
+      },
+      {
+        "profile": "S1-20-160-V2",
+        "op": "CALL_t6",
+        "hardfork": "prague",
+        "calldata_bytes": 6824,
+        "nonzero_bytes_N": 6796,
+        "zero_bytes_Z": 28,
+        "tokens_T": 27212,
+        "exec_gas_E": 151834,
+        "headroom_6T_minus_E": 11438,
+        "receipt_gas_used": 293120,
+        "floor_binds": true,
+        "eip7623_floor": 293120,
+        "six_T": 163272,
+        "matches_eip7623_model": true
+      },
+      {
+        "profile": "S1-20-160-V2",
+        "op": "CALL_t8",
+        "hardfork": "prague",
+        "calldata_bytes": 6744,
+        "nonzero_bytes_N": 6716,
+        "zero_bytes_Z": 28,
+        "tokens_T": 26892,
+        "exec_gas_E": 151278,
+        "headroom_6T_minus_E": 10074,
+        "receipt_gas_used": 289920,
+        "floor_binds": true,
+        "eip7623_floor": 289920,
+        "six_T": 161352,
+        "matches_eip7623_model": true
+      },
+      {
+        "profile": "S1-20-160-V2",
+        "op": "REKEY_02",
+        "hardfork": "prague",
+        "calldata_bytes": 7068,
+        "nonzero_bytes_N": 7025,
+        "zero_bytes_Z": 43,
+        "tokens_T": 28143,
+        "exec_gas_E": 155924,
+        "headroom_6T_minus_E": 12934,
+        "receipt_gas_used": 302430,
+        "floor_binds": true,
+        "eip7623_floor": 302430,
+        "six_T": 168858,
+        "matches_eip7623_model": true
+      },
+      {
+        "profile": "S1-20-160-V2",
+        "op": "CALLREKEY_03",
+        "hardfork": "prague",
+        "calldata_bytes": 7164,
+        "nonzero_bytes_N": 7102,
+        "zero_bytes_Z": 62,
+        "tokens_T": 28470,
+        "exec_gas_E": 165191,
+        "headroom_6T_minus_E": 5629,
+        "receipt_gas_used": 305700,
+        "floor_binds": true,
+        "eip7623_floor": 305700,
+        "six_T": 170820,
+        "matches_eip7623_model": true
+      },
+      {
+        "profile": "S1-20-160-V2",
+        "op": "CARRY_04",
+        "hardfork": "prague",
+        "calldata_bytes": 7172,
+        "nonzero_bytes_N": 7103,
+        "zero_bytes_Z": 69,
+        "tokens_T": 28481,
+        "exec_gas_E": 155704,
+        "headroom_6T_minus_E": 15182,
+        "receipt_gas_used": 305810,
+        "floor_binds": true,
+        "eip7623_floor": 305810,
+        "six_T": 170886,
+        "matches_eip7623_model": true
+      },
+      {
+        "profile": "S1-20-160-V2",
+        "op": "ACTIVATE_t4",
+        "hardfork": "prague",
+        "calldata_bytes": 21,
+        "nonzero_bytes_N": 21,
+        "zero_bytes_Z": 0,
+        "tokens_T": 84,
+        "exec_gas_E": 45714,
+        "headroom_6T_minus_E": -45210,
+        "receipt_gas_used": 67050,
+        "floor_binds": false,
+        "eip7623_floor": 21840,
+        "six_T": 504,
+        "matches_eip7623_model": true
+      },
+      {
+        "profile": "S1-20-160-V2",
+        "op": "ACTIVATE_t6",
+        "hardfork": "prague",
+        "calldata_bytes": 21,
+        "nonzero_bytes_N": 21,
+        "zero_bytes_Z": 0,
+        "tokens_T": 84,
+        "exec_gas_E": 63653,
+        "headroom_6T_minus_E": -63149,
+        "receipt_gas_used": 84989,
+        "floor_binds": false,
+        "eip7623_floor": 21840,
+        "six_T": 504,
+        "matches_eip7623_model": true
+      },
+      {
+        "profile": "S1-20-160-V2",
+        "op": "ACTIVATE_t8",
+        "hardfork": "prague",
+        "calldata_bytes": 21,
+        "nonzero_bytes_N": 21,
+        "zero_bytes_Z": 0,
+        "tokens_T": 84,
+        "exec_gas_E": 136417,
+        "headroom_6T_minus_E": -135913,
+        "receipt_gas_used": 157753,
+        "floor_binds": false,
+        "eip7623_floor": 21840,
+        "six_T": 504,
+        "matches_eip7623_model": true
+      },
+      {
+        "profile": "S1-20-160-V2",
+        "op": "CALL_t0",
+        "hardfork": "osaka",
+        "calldata_bytes": 7064,
+        "nonzero_bytes_N": 7036,
+        "zero_bytes_Z": 28,
+        "tokens_T": 28172,
+        "exec_gas_E": 148213,
+        "headroom_6T_minus_E": 20819,
+        "receipt_gas_used": 302720,
+        "floor_binds": true,
+        "eip7623_floor": 302720,
+        "six_T": 169032,
+        "matches_eip7623_model": true
+      },
+      {
+        "profile": "S1-20-160-V2",
+        "op": "CALL_t4",
+        "hardfork": "osaka",
+        "calldata_bytes": 6904,
+        "nonzero_bytes_N": 6876,
+        "zero_bytes_Z": 28,
+        "tokens_T": 27532,
+        "exec_gas_E": 152390,
+        "headroom_6T_minus_E": 12802,
+        "receipt_gas_used": 296320,
+        "floor_binds": true,
+        "eip7623_floor": 296320,
+        "six_T": 165192,
+        "matches_eip7623_model": true
+      },
+      {
+        "profile": "S1-20-160-V2",
+        "op": "CALL_t6",
+        "hardfork": "osaka",
+        "calldata_bytes": 6824,
+        "nonzero_bytes_N": 6796,
+        "zero_bytes_Z": 28,
+        "tokens_T": 27212,
+        "exec_gas_E": 151834,
+        "headroom_6T_minus_E": 11438,
+        "receipt_gas_used": 293120,
+        "floor_binds": true,
+        "eip7623_floor": 293120,
+        "six_T": 163272,
+        "matches_eip7623_model": true
+      },
+      {
+        "profile": "S1-20-160-V2",
+        "op": "CALL_t8",
+        "hardfork": "osaka",
+        "calldata_bytes": 6744,
+        "nonzero_bytes_N": 6716,
+        "zero_bytes_Z": 28,
+        "tokens_T": 26892,
+        "exec_gas_E": 151278,
+        "headroom_6T_minus_E": 10074,
+        "receipt_gas_used": 289920,
+        "floor_binds": true,
+        "eip7623_floor": 289920,
+        "six_T": 161352,
+        "matches_eip7623_model": true
+      },
+      {
+        "profile": "S1-20-160-V2",
+        "op": "REKEY_02",
+        "hardfork": "osaka",
+        "calldata_bytes": 7068,
+        "nonzero_bytes_N": 7025,
+        "zero_bytes_Z": 43,
+        "tokens_T": 28143,
+        "exec_gas_E": 155924,
+        "headroom_6T_minus_E": 12934,
+        "receipt_gas_used": 302430,
+        "floor_binds": true,
+        "eip7623_floor": 302430,
+        "six_T": 168858,
+        "matches_eip7623_model": true
+      },
+      {
+        "profile": "S1-20-160-V2",
+        "op": "CALLREKEY_03",
+        "hardfork": "osaka",
+        "calldata_bytes": 7164,
+        "nonzero_bytes_N": 7102,
+        "zero_bytes_Z": 62,
+        "tokens_T": 28470,
+        "exec_gas_E": 165191,
+        "headroom_6T_minus_E": 5629,
+        "receipt_gas_used": 305700,
+        "floor_binds": true,
+        "eip7623_floor": 305700,
+        "six_T": 170820,
+        "matches_eip7623_model": true
+      },
+      {
+        "profile": "S1-20-160-V2",
+        "op": "CARRY_04",
+        "hardfork": "osaka",
+        "calldata_bytes": 7172,
+        "nonzero_bytes_N": 7103,
+        "zero_bytes_Z": 69,
+        "tokens_T": 28481,
+        "exec_gas_E": 155704,
+        "headroom_6T_minus_E": 15182,
+        "receipt_gas_used": 305810,
+        "floor_binds": true,
+        "eip7623_floor": 305810,
+        "six_T": 170886,
+        "matches_eip7623_model": true
+      },
+      {
+        "profile": "S1-20-160-V2",
+        "op": "ACTIVATE_t4",
+        "hardfork": "osaka",
+        "calldata_bytes": 21,
+        "nonzero_bytes_N": 21,
+        "zero_bytes_Z": 0,
+        "tokens_T": 84,
+        "exec_gas_E": 45714,
+        "headroom_6T_minus_E": -45210,
+        "receipt_gas_used": 67050,
+        "floor_binds": false,
+        "eip7623_floor": 21840,
+        "six_T": 504,
+        "matches_eip7623_model": true
+      },
+      {
+        "profile": "S1-20-160-V2",
+        "op": "ACTIVATE_t6",
+        "hardfork": "osaka",
+        "calldata_bytes": 21,
+        "nonzero_bytes_N": 21,
+        "zero_bytes_Z": 0,
+        "tokens_T": 84,
+        "exec_gas_E": 63653,
+        "headroom_6T_minus_E": -63149,
+        "receipt_gas_used": 84989,
+        "floor_binds": false,
+        "eip7623_floor": 21840,
+        "six_T": 504,
+        "matches_eip7623_model": true
+      },
+      {
+        "profile": "S1-20-160-V2",
+        "op": "ACTIVATE_t8",
+        "hardfork": "osaka",
+        "calldata_bytes": 21,
+        "nonzero_bytes_N": 21,
+        "zero_bytes_Z": 0,
+        "tokens_T": 84,
+        "exec_gas_E": 136417,
+        "headroom_6T_minus_E": -135913,
+        "receipt_gas_used": 157753,
+        "floor_binds": false,
+        "eip7623_floor": 21840,
+        "six_T": 504,
+        "matches_eip7623_model": true
+      }
+    ],
+    "deploy_rows": [
+      {
+        "item": "PorsS1Account (v2)",
+        "hardfork": "prague",
+        "gasUsed": 2268497
+      },
+      {
+        "item": "PorsS1XmssCache deployer",
+        "hardfork": "prague",
+        "gasUsed": 102961
+      },
+      {
+        "item": "XmssCache t=4",
+        "hardfork": "prague",
+        "gasUsed": 334545
+      },
+      {
+        "item": "XmssCache t=6",
+        "hardfork": "prague",
+        "gasUsed": 1166925
+      },
+      {
+        "item": "XmssCache t=8",
+        "hardfork": "prague",
+        "gasUsed": 4497979
+      },
+      {
+        "item": "PorsS1Account (v2)",
+        "hardfork": "osaka",
+        "gasUsed": 2268497
+      },
+      {
+        "item": "PorsS1XmssCache deployer",
+        "hardfork": "osaka",
+        "gasUsed": 102961
+      },
+      {
+        "item": "XmssCache t=4",
+        "hardfork": "osaka",
+        "gasUsed": 334545
+      },
+      {
+        "item": "XmssCache t=6",
+        "hardfork": "osaka",
+        "gasUsed": 1166925
+      },
+      {
+        "item": "XmssCache t=8",
+        "hardfork": "osaka",
+        "gasUsed": 4497979
+      }
+    ],
+    "failures": []
+  },
+  "runtime": {
+    "bytes": {
+      "PorsS1Account": 9808,
+      "PorsS1Factory": 10340,
+      "PorsS1XmssCache": 229
+    },
+    "parity": true,
+    "clz": 0
+  },
+  "offchain": [
+    {
+      "profile": "S1-20-160-V2",
+      "hardware": "Apple M1 Pro",
+      "keygen_1_ms": 3425.2,
+      "keygen_ms": 895.6,
+      "keygen_8_ms": 587.5,
+      "sign_call_median_ms": 29.57,
+      "sign_call_p95_ms": 75.99,
+      "verify_call_median_us": 46.54,
+      "verify_rekey_median_us": 46.42,
+      "peak_rss_mib": 5.98
+    },
+    {
+      "profile": "S1-20-160-V2-SHA2",
+      "hardware": "Apple M1 Pro",
+      "keygen_1_ms": 991.5,
+      "keygen_ms": 259.6,
+      "keygen_8_ms": 168.1,
+      "sign_call_median_ms": 12.98,
+      "sign_call_p95_ms": 38.31,
+      "verify_call_median_us": 14.38,
+      "verify_rekey_median_us": 14.58,
+      "peak_rss_mib": 7.89
+    },
+    {
+      "profile": "S1-20-160-V2-D2",
+      "hardware": "Apple M1 Pro",
+      "keygen_1_ms": 493.4,
+      "keygen_ms": 130.0,
+      "keygen_8_ms": 84.1,
+      "sign_call_median_ms": 1.497,
+      "sign_call_p95_ms": 2.931,
+      "verify_call_median_us": 36.71,
+      "verify_rekey_median_us": 37.13,
+      "peak_rss_mib": 5.55
+    },
+    {
+      "profile": "S1-20-160-V2-D2C",
+      "hardware": "Apple M1 Pro",
+      "keygen_1_ms": 247.3,
+      "keygen_ms": 65.4,
+      "keygen_8_ms": 41.1,
+      "sign_call_median_ms": 2.713,
+      "sign_call_p95_ms": 4.688,
+      "verify_call_median_us": 36.67,
+      "verify_rekey_median_us": 36.75,
+      "peak_rss_mib": 4.69
+    }
+  ],
+  "modeled_widths": [
+    {
+      "revision": "pre-release parameter set",
+      "w": 16,
+      "chains": 40,
+      "delta_bytes": 260,
+      "keygen_work": 0.37,
+      "min_sum": 300
+    },
+    {
+      "revision": "pre-release parameter set",
+      "w": 32,
+      "chains": 32,
+      "delta_bytes": 100,
+      "keygen_work": 0.59,
+      "min_sum": 520
+    },
+    {
+      "revision": "pre-release parameter set",
+      "w": 48,
+      "chains": 29,
+      "delta_bytes": 40,
+      "keygen_work": 0.81,
+      "min_sum": 892
+    },
+    {
+      "revision": "pre-release parameter set",
+      "w": 64,
+      "chains": 27,
+      "delta_bytes": 0,
+      "keygen_work": 1.0,
+      "min_sum": 1231
+    },
+    {
+      "revision": "pre-release parameter set",
+      "w": 80,
+      "chains": 26,
+      "delta_bytes": -20,
+      "keygen_work": 1.2,
+      "min_sum": 1585
+    },
+    {
+      "revision": "pre-release parameter set",
+      "w": 96,
+      "chains": 25,
+      "delta_bytes": -40,
+      "keygen_work": 1.39,
+      "min_sum": 1905
+    },
+    {
+      "revision": "pre-release parameter set",
+      "w": 128,
+      "chains": 23,
+      "delta_bytes": -80,
+      "keygen_work": 1.7,
+      "min_sum": 2450
+    },
+    {
+      "revision": "pre-release parameter set",
+      "w": 256,
+      "chains": 20,
+      "delta_bytes": -140,
+      "keygen_work": 2.96,
+      "min_sum": 4628
+    }
+  ],
+  "c99": {
+    "iterations": 10000,
+    "mean_verify_us": {
+      "1": 186.66,
+      "8": 180.84
+    }
+  },
+  "iphone": {
+    "baseline": {
+      "algorithm": "SLH-DSA-SHA2-128s",
+      "mode": "pure-hedged",
+      "messageBytes": 32,
+      "signatureBytes": 7856,
+      "iterations": 30,
+      "warmupIterations": 3,
+      "thermalStateBefore": "nominal",
+      "thermalStateAfter": "nominal",
+      "isLowPowerModeEnabled": false,
+      "currentRssBytes": 47415296,
+      "peakRssBytes": 47677440,
+      "allVerified": true,
+      "keyGenMs": 78.793375,
+      "sign": {
+        "minMs": 322.630792,
+        "medianMs": 329.12850000000003,
+        "p95Ms": 342.95925,
+        "maxMs": 343.518042
+      },
+      "verify": {
+        "minMs": 0.315833,
+        "medianMs": 0.3356875,
+        "p95Ms": 0.360417,
+        "maxMs": 0.3705
+      }
+    },
+    "porsS1": {
+      "suite": "PORS-S1",
+      "allVerified": true,
+      "iterations": 30,
+      "warmupIterations": 3,
+      "workerCounts": [
+        1,
+        6
+      ],
+      "thermalStateBefore": "nominal",
+      "thermalStateAfter": "nominal",
+      "isLowPowerModeEnabled": false,
+      "currentRssBytes": 78774272,
+      "peakRssBytes": 80986112,
+      "runs": [
+        {
+          "algorithm": "PORS-S1 SHA-256",
+          "profile": "S1-20-160",
+          "workers": 1,
+          "keyGenWorkers": 6,
+          "iterations": 30,
+          "warmupIterations": 3,
+          "signatureBytes": {
+            "min": 3523,
+            "median": 3683,
+            "max": 3723
+          },
+          "parallelMatchesSerial": null,
+          "thermalStateBefore": "nominal",
+          "thermalStateAfter": "nominal",
+          "isLowPowerModeEnabled": false,
+          "currentRssBytes": 60440576,
+          "peakRssBytes": 60620800,
+          "allVerified": true,
+          "keyGenMs": 4009.907334,
+          "sign": {
+            "minMs": 62.139167,
+            "medianMs": 155.4171245,
+            "p95Ms": 463.003042,
+            "maxMs": 513.40875
+          },
+          "verify": {
+            "minMs": 0.169709,
+            "medianMs": 0.1759375,
+            "p95Ms": 0.200291,
+            "maxMs": 0.252333
+          },
+          "speedupVsBaseline": {
+            "sign": {
+              "median": 2.117710651634145,
+              "p95": 0.7407278546562983
+            },
+            "verify": {
+              "median": 1.907992895204263,
+              "p95": 1.7994667758411511
+            }
+          }
+        },
+        {
+          "algorithm": "PORS-S1 SHA-256",
+          "profile": "S1-20-160",
+          "workers": 6,
+          "keyGenWorkers": 6,
+          "iterations": 30,
+          "warmupIterations": 3,
+          "signatureBytes": {
+            "min": 3523,
+            "median": 3683,
+            "max": 3723
+          },
+          "parallelMatchesSerial": true,
+          "thermalStateBefore": "nominal",
+          "thermalStateAfter": "nominal",
+          "isLowPowerModeEnabled": false,
+          "currentRssBytes": 60407808,
+          "peakRssBytes": 60620800,
+          "allVerified": true,
+          "keyGenMs": 4009.907334,
+          "sign": {
+            "minMs": 20.181458,
+            "medianMs": 46.9368125,
+            "p95Ms": 133.079708,
+            "maxMs": 147.979
+          },
+          "verify": {
+            "minMs": 0.17075,
+            "medianMs": 0.1813745,
+            "p95Ms": 0.212625,
+            "maxMs": 0.214125
+          },
+          "speedupVsBaseline": {
+            "sign": {
+              "median": 7.012161296636835,
+              "p95": 2.577096502195511
+            },
+            "verify": {
+              "median": 1.850797658987344,
+              "p95": 1.6950828924162256
+            }
+          }
+        },
+        {
+          "algorithm": "PORS-S1 SHA-256",
+          "profile": "S1-20-160-STARK",
+          "workers": 1,
+          "keyGenWorkers": 6,
+          "iterations": 30,
+          "warmupIterations": 3,
+          "signatureBytes": {
+            "min": 3523,
+            "median": 3703,
+            "max": 3723
+          },
+          "parallelMatchesSerial": null,
+          "thermalStateBefore": "nominal",
+          "thermalStateAfter": "nominal",
+          "isLowPowerModeEnabled": false,
+          "currentRssBytes": 60194816,
+          "peakRssBytes": 60620800,
+          "allVerified": true,
+          "keyGenMs": 4102.557,
+          "sign": {
+            "minMs": 98.013209,
+            "medianMs": 298.1386875,
+            "p95Ms": 1114.582292,
+            "maxMs": 1388.5335
+          },
+          "verify": {
+            "minMs": 0.160292,
+            "medianMs": 0.164833,
+            "p95Ms": 0.192583,
+            "maxMs": 0.200292
+          },
+          "speedupVsBaseline": {
+            "sign": {
+              "median": 1.103944284319022,
+              "p95": 0.3077020444893269
+            },
+            "verify": {
+              "median": 2.036530913105992,
+              "p95": 1.8714891760955015
+            }
+          }
+        },
+        {
+          "algorithm": "PORS-S1 SHA-256",
+          "profile": "S1-20-160-STARK",
+          "workers": 6,
+          "keyGenWorkers": 6,
+          "iterations": 30,
+          "warmupIterations": 3,
+          "signatureBytes": {
+            "min": 3523,
+            "median": 3703,
+            "max": 3723
+          },
+          "parallelMatchesSerial": true,
+          "thermalStateBefore": "nominal",
+          "thermalStateAfter": "nominal",
+          "isLowPowerModeEnabled": false,
+          "currentRssBytes": 60260352,
+          "peakRssBytes": 60620800,
+          "allVerified": true,
+          "keyGenMs": 4102.557,
+          "sign": {
+            "minMs": 31.267292,
+            "medianMs": 92.3955205,
+            "p95Ms": 327.8135,
+            "maxMs": 434.982625
+          },
+          "verify": {
+            "minMs": 0.173542,
+            "medianMs": 0.185521,
+            "p95Ms": 0.207167,
+            "maxMs": 0.219125
+          },
+          "speedupVsBaseline": {
+            "sign": {
+              "median": 3.5621694452167736,
+              "p95": 1.046202337609647
+            },
+            "verify": {
+              "median": 1.809431277321705,
+              "p95": 1.7397413680750313
+            }
+          }
+        },
+        {
+          "algorithm": "PORS-S1 SHA-256",
+          "profile": "S1-20-160-BALANCED",
+          "workers": 1,
+          "keyGenWorkers": 6,
+          "iterations": 30,
+          "warmupIterations": 3,
+          "signatureBytes": {
+            "min": 3583,
+            "median": 3793,
+            "max": 3843
+          },
+          "parallelMatchesSerial": null,
+          "thermalStateBefore": "nominal",
+          "thermalStateAfter": "nominal",
+          "isLowPowerModeEnabled": false,
+          "currentRssBytes": 60325888,
+          "peakRssBytes": 60620800,
+          "allVerified": true,
+          "keyGenMs": 9016.828125,
+          "sign": {
+            "minMs": 69.148458,
+            "medianMs": 341.9602085,
+            "p95Ms": 1479.110792,
+            "maxMs": 1967.464542
+          },
+          "verify": {
+            "minMs": 0.161333,
+            "medianMs": 0.16783350000000002,
+            "p95Ms": 0.198375,
+            "maxMs": 0.205958
+          },
+          "speedupVsBaseline": {
+            "sign": {
+              "median": 0.962476018609633,
+              "p95": 0.23186853334783863
+            },
+            "verify": {
+              "median": 2.0001221448638082,
+              "p95": 1.8168468809073723
+            }
+          }
+        },
+        {
+          "algorithm": "PORS-S1 SHA-256",
+          "profile": "S1-20-160-BALANCED",
+          "workers": 6,
+          "keyGenWorkers": 6,
+          "iterations": 30,
+          "warmupIterations": 3,
+          "signatureBytes": {
+            "min": 3583,
+            "median": 3793,
+            "max": 3843
+          },
+          "parallelMatchesSerial": true,
+          "thermalStateBefore": "nominal",
+          "thermalStateAfter": "nominal",
+          "isLowPowerModeEnabled": false,
+          "currentRssBytes": 60407808,
+          "peakRssBytes": 60620800,
+          "allVerified": true,
+          "keyGenMs": 9016.828125,
+          "sign": {
+            "minMs": 23.681,
+            "medianMs": 106.8210415,
+            "p95Ms": 460.557875,
+            "maxMs": 625.578917
+          },
+          "verify": {
+            "minMs": 0.181459,
+            "medianMs": 0.19172899999999998,
+            "p95Ms": 0.212708,
+            "maxMs": 0.215041
+          },
+          "speedupVsBaseline": {
+            "sign": {
+              "median": 3.081120492538916,
+              "p95": 0.7446604837665625
+            },
+            "verify": {
+              "median": 1.7508436386775086,
+              "p95": 1.6944214604058143
+            }
+          }
+        },
+        {
+          "algorithm": "PORS-S1 SHA-256",
+          "profile": "S1-16-128",
+          "workers": 1,
+          "keyGenWorkers": 6,
+          "iterations": 30,
+          "warmupIterations": 3,
+          "signatureBytes": {
+            "min": 2343,
+            "median": 2455,
+            "max": 2471
+          },
+          "parallelMatchesSerial": null,
+          "thermalStateBefore": "nominal",
+          "thermalStateAfter": "nominal",
+          "isLowPowerModeEnabled": false,
+          "currentRssBytes": 59686912,
+          "peakRssBytes": 60620800,
+          "allVerified": true,
+          "keyGenMs": 1951.920125,
+          "sign": {
+            "minMs": 73.361625,
+            "medianMs": 270.83929149999994,
+            "p95Ms": 661.492459,
+            "maxMs": 735.643958
+          },
+          "verify": {
+            "minMs": 0.135917,
+            "medianMs": 0.13997900000000002,
+            "p95Ms": 0.1485,
+            "maxMs": 0.157667
+          },
+          "speedupVsBaseline": {
+            "sign": {
+              "median": 1.2152169582824364,
+              "p95": 0.5184628264976184
+            },
+            "verify": {
+              "median": 2.398127576279299,
+              "p95": 2.427050505050505
+            }
+          }
+        },
+        {
+          "algorithm": "PORS-S1 SHA-256",
+          "profile": "S1-16-128",
+          "workers": 6,
+          "keyGenWorkers": 6,
+          "iterations": 30,
+          "warmupIterations": 3,
+          "signatureBytes": {
+            "min": 2343,
+            "median": 2455,
+            "max": 2471
+          },
+          "parallelMatchesSerial": true,
+          "thermalStateBefore": "nominal",
+          "thermalStateAfter": "nominal",
+          "isLowPowerModeEnabled": false,
+          "currentRssBytes": 59752448,
+          "peakRssBytes": 60620800,
+          "allVerified": true,
+          "keyGenMs": 1951.920125,
+          "sign": {
+            "minMs": 26.273166,
+            "medianMs": 87.9261875,
+            "p95Ms": 198.566875,
+            "maxMs": 226.348416
+          },
+          "verify": {
+            "minMs": 0.149125,
+            "medianMs": 0.16297899999999998,
+            "p95Ms": 0.174458,
+            "maxMs": 0.177416
+          },
+          "speedupVsBaseline": {
+            "sign": {
+              "median": 3.743236336728464,
+              "p95": 1.7271725205928732
+            },
+            "verify": {
+              "median": 2.059697875186374,
+              "p95": 2.065924176592647
+            }
+          }
+        },
+        {
+          "algorithm": "PORS-S1 SHA-256",
+          "profile": "S1-20-160-V2",
+          "workers": 1,
+          "keyGenWorkers": 6,
+          "iterations": 30,
+          "warmupIterations": 3,
+          "signatureBytes": {
+            "min": 3383,
+            "median": 3483,
+            "max": 3503
+          },
+          "parallelMatchesSerial": null,
+          "thermalStateBefore": "nominal",
+          "thermalStateAfter": "nominal",
+          "isLowPowerModeEnabled": false,
+          "currentRssBytes": 73367552,
+          "peakRssBytes": 73580544,
+          "allVerified": true,
+          "keyGenMs": 4455.699792,
+          "sign": {
+            "minMs": 231.349625,
+            "medianMs": 864.1143959999999,
+            "p95Ms": 1902.389083,
+            "maxMs": 2999.706416
+          },
+          "verify": {
+            "minMs": 0.170708,
+            "medianMs": 0.193437,
+            "p95Ms": 0.223084,
+            "maxMs": 0.231208
+          },
+          "speedupVsBaseline": {
+            "sign": {
+              "median": 0.3808853336127038,
+              "p95": 0.18027818444961083
+            },
+            "verify": {
+              "median": 1.7353841302336164,
+              "p95": 1.615611159921823
+            }
+          }
+        },
+        {
+          "algorithm": "PORS-S1 SHA-256",
+          "profile": "S1-20-160-V2",
+          "workers": 6,
+          "keyGenWorkers": 6,
+          "iterations": 30,
+          "warmupIterations": 3,
+          "signatureBytes": {
+            "min": 3383,
+            "median": 3483,
+            "max": 3503
+          },
+          "parallelMatchesSerial": true,
+          "thermalStateBefore": "nominal",
+          "thermalStateAfter": "nominal",
+          "isLowPowerModeEnabled": false,
+          "currentRssBytes": 73498624,
+          "peakRssBytes": 73662464,
+          "allVerified": true,
+          "keyGenMs": 4455.699792,
+          "sign": {
+            "minMs": 80.222292,
+            "medianMs": 309.25800000000004,
+            "p95Ms": 652.69975,
+            "maxMs": 997.848917
+          },
+          "verify": {
+            "minMs": 0.275792,
+            "medianMs": 0.3099375,
+            "p95Ms": 0.443417,
+            "maxMs": 0.457417
+          },
+          "speedupVsBaseline": {
+            "sign": {
+              "median": 1.0642521777932987,
+              "p95": 0.5254471906876018
+            },
+            "verify": {
+              "median": 1.0830812663843519,
+              "p95": 0.8128172803478441
+            }
+          }
+        },
+        {
+          "algorithm": "PORS-S1 Keccak-256",
+          "profile": "S1-20-160",
+          "workers": 1,
+          "keyGenWorkers": 6,
+          "iterations": 30,
+          "warmupIterations": 3,
+          "signatureBytes": {
+            "min": 3563,
+            "median": 3683,
+            "max": 3723
+          },
+          "parallelMatchesSerial": null,
+          "thermalStateBefore": "nominal",
+          "thermalStateAfter": "nominal",
+          "isLowPowerModeEnabled": false,
+          "currentRssBytes": 60309504,
+          "peakRssBytes": 73662464,
+          "allVerified": true,
+          "keyGenMs": 4141.274333,
+          "sign": {
+            "minMs": 54.561542,
+            "medianMs": 175.4232085,
+            "p95Ms": 374.194167,
+            "maxMs": 565.664209
+          },
+          "verify": {
+            "minMs": 0.145,
+            "medianMs": 0.14987499999999998,
+            "p95Ms": 0.159708,
+            "maxMs": 0.167958
+          },
+          "speedupVsBaseline": {
+            "sign": {
+              "median": 1.8761970141482167,
+              "p95": 0.9165275149786074
+            },
+            "verify": {
+              "median": 2.2397831526271896,
+              "p95": 2.256724772710196
+            }
+          }
+        },
+        {
+          "algorithm": "PORS-S1 Keccak-256",
+          "profile": "S1-20-160",
+          "workers": 6,
+          "keyGenWorkers": 6,
+          "iterations": 30,
+          "warmupIterations": 3,
+          "signatureBytes": {
+            "min": 3563,
+            "median": 3683,
+            "max": 3723
+          },
+          "parallelMatchesSerial": true,
+          "thermalStateBefore": "nominal",
+          "thermalStateAfter": "nominal",
+          "isLowPowerModeEnabled": false,
+          "currentRssBytes": 60375040,
+          "peakRssBytes": 73662464,
+          "allVerified": true,
+          "keyGenMs": 4141.274333,
+          "sign": {
+            "minMs": 19.182667,
+            "medianMs": 57.9478335,
+            "p95Ms": 123.123792,
+            "maxMs": 190.81775
+          },
+          "verify": {
+            "minMs": 0.165,
+            "medianMs": 0.200229,
+            "p95Ms": 0.22275,
+            "maxMs": 0.245625
+          },
+          "speedupVsBaseline": {
+            "sign": {
+              "median": 5.679737793821058,
+              "p95": 2.785483166405401
+            },
+            "verify": {
+              "median": 1.676517887019363,
+              "p95": 1.61803367003367
+            }
+          }
+        },
+        {
+          "algorithm": "PORS-S1 Keccak-256",
+          "profile": "S1-20-160-STARK",
+          "workers": 1,
+          "keyGenWorkers": 6,
+          "iterations": 30,
+          "warmupIterations": 3,
+          "signatureBytes": {
+            "min": 3563,
+            "median": 3683,
+            "max": 3723
+          },
+          "parallelMatchesSerial": null,
+          "thermalStateBefore": "nominal",
+          "thermalStateAfter": "nominal",
+          "isLowPowerModeEnabled": false,
+          "currentRssBytes": 60440576,
+          "peakRssBytes": 73662464,
+          "allVerified": true,
+          "keyGenMs": 4293.817916,
+          "sign": {
+            "minMs": 103.725042,
+            "medianMs": 426.95420850000005,
+            "p95Ms": 1064.577083,
+            "maxMs": 1171.675208
+          },
+          "verify": {
+            "minMs": 0.138708,
+            "medianMs": 0.148146,
+            "p95Ms": 0.172791,
+            "maxMs": 0.179791
+          },
+          "speedupVsBaseline": {
+            "sign": {
+              "median": 0.7708754087617806,
+              "p95": 0.3221553943595459
+            },
+            "verify": {
+              "median": 2.265923480890473,
+              "p95": 2.085855166067677
+            }
+          }
+        },
+        {
+          "algorithm": "PORS-S1 Keccak-256",
+          "profile": "S1-20-160-STARK",
+          "workers": 6,
+          "keyGenWorkers": 6,
+          "iterations": 30,
+          "warmupIterations": 3,
+          "signatureBytes": {
+            "min": 3563,
+            "median": 3683,
+            "max": 3723
+          },
+          "parallelMatchesSerial": true,
+          "thermalStateBefore": "nominal",
+          "thermalStateAfter": "nominal",
+          "isLowPowerModeEnabled": false,
+          "currentRssBytes": 60506112,
+          "peakRssBytes": 73662464,
+          "allVerified": true,
+          "keyGenMs": 4293.817916,
+          "sign": {
+            "minMs": 33.391583,
+            "medianMs": 156.031917,
+            "p95Ms": 393.974042,
+            "maxMs": 409.625291
+          },
+          "verify": {
+            "minMs": 0.177333,
+            "medianMs": 0.3236255,
+            "p95Ms": 0.384625,
+            "maxMs": 0.387875
+          },
+          "speedupVsBaseline": {
+            "sign": {
+              "median": 2.109366508648356,
+              "p95": 0.8705123014170563
+            },
+            "verify": {
+              "median": 1.0372714758262251,
+              "p95": 0.937060773480663
+            }
+          }
+        },
+        {
+          "algorithm": "PORS-S1 Keccak-256",
+          "profile": "S1-20-160-BALANCED",
+          "workers": 1,
+          "keyGenWorkers": 6,
+          "iterations": 30,
+          "warmupIterations": 3,
+          "signatureBytes": {
+            "min": 3663,
+            "median": 3803,
+            "max": 3843
+          },
+          "parallelMatchesSerial": null,
+          "thermalStateBefore": "nominal",
+          "thermalStateAfter": "nominal",
+          "isLowPowerModeEnabled": false,
+          "currentRssBytes": 60440576,
+          "peakRssBytes": 73662464,
+          "allVerified": true,
+          "keyGenMs": 8763.609917,
+          "sign": {
+            "minMs": 77.764,
+            "medianMs": 372.5610415,
+            "p95Ms": 1138.302125,
+            "maxMs": 1429.687833
+          },
+          "verify": {
+            "minMs": 0.138959,
+            "medianMs": 0.1510205,
+            "p95Ms": 0.192041,
+            "maxMs": 0.197291
+          },
+          "speedupVsBaseline": {
+            "sign": {
+              "median": 0.8834216768207098,
+              "p95": 0.3012901781238439
+            },
+            "verify": {
+              "median": 2.2227942564088985,
+              "p95": 1.8767711061700367
+            }
+          }
+        },
+        {
+          "algorithm": "PORS-S1 Keccak-256",
+          "profile": "S1-20-160-BALANCED",
+          "workers": 6,
+          "keyGenWorkers": 6,
+          "iterations": 30,
+          "warmupIterations": 3,
+          "signatureBytes": {
+            "min": 3663,
+            "median": 3803,
+            "max": 3843
+          },
+          "parallelMatchesSerial": true,
+          "thermalStateBefore": "nominal",
+          "thermalStateAfter": "nominal",
+          "isLowPowerModeEnabled": false,
+          "currentRssBytes": 60669952,
+          "peakRssBytes": 73662464,
+          "allVerified": true,
+          "keyGenMs": 8763.609917,
+          "sign": {
+            "minMs": 25.377541,
+            "medianMs": 110.569625,
+            "p95Ms": 307.203291,
+            "maxMs": 358.483791
+          },
+          "verify": {
+            "minMs": 0.175583,
+            "medianMs": 0.177979,
+            "p95Ms": 0.193875,
+            "maxMs": 0.194125
+          },
+          "speedupVsBaseline": {
+            "sign": {
+              "median": 2.976662894533648,
+              "p95": 1.116391848809979
+            },
+            "verify": {
+              "median": 1.8861073497435092,
+              "p95": 1.8590174081237911
+            }
+          }
+        },
+        {
+          "algorithm": "PORS-S1 Keccak-256",
+          "profile": "S1-16-128",
+          "workers": 1,
+          "keyGenWorkers": 6,
+          "iterations": 30,
+          "warmupIterations": 3,
+          "signatureBytes": {
+            "min": 2311,
+            "median": 2455,
+            "max": 2471
+          },
+          "parallelMatchesSerial": null,
+          "thermalStateBefore": "nominal",
+          "thermalStateAfter": "nominal",
+          "isLowPowerModeEnabled": false,
+          "currentRssBytes": 59785216,
+          "peakRssBytes": 73662464,
+          "allVerified": true,
+          "keyGenMs": 1727.673541,
+          "sign": {
+            "minMs": 67.281875,
+            "medianMs": 338.40075,
+            "p95Ms": 800.802333,
+            "maxMs": 1182.642667
+          },
+          "verify": {
+            "minMs": 0.144375,
+            "medianMs": 0.146542,
+            "p95Ms": 0.172625,
+            "maxMs": 0.180292
+          },
+          "speedupVsBaseline": {
+            "sign": {
+              "median": 0.9725997947699584,
+              "p95": 0.42826954401492734
+            },
+            "verify": {
+              "median": 2.290725525787829,
+              "p95": 2.0878609703113686
+            }
+          }
+        },
+        {
+          "algorithm": "PORS-S1 Keccak-256",
+          "profile": "S1-16-128",
+          "workers": 6,
+          "keyGenWorkers": 6,
+          "iterations": 30,
+          "warmupIterations": 3,
+          "signatureBytes": {
+            "min": 2311,
+            "median": 2455,
+            "max": 2471
+          },
+          "parallelMatchesSerial": true,
+          "thermalStateBefore": "nominal",
+          "thermalStateAfter": "nominal",
+          "isLowPowerModeEnabled": false,
+          "currentRssBytes": 59850752,
+          "peakRssBytes": 73662464,
+          "allVerified": true,
+          "keyGenMs": 1727.673541,
+          "sign": {
+            "minMs": 19.120458,
+            "medianMs": 82.1007285,
+            "p95Ms": 188.977833,
+            "maxMs": 279.231833
+          },
+          "verify": {
+            "minMs": 0.144292,
+            "medianMs": 0.147333,
+            "p95Ms": 0.150792,
+            "maxMs": 0.151042
+          },
+          "speedupVsBaseline": {
+            "sign": {
+              "median": 4.008837753492042,
+              "p95": 1.8148120578777087
+            },
+            "verify": {
+              "median": 2.2784271005138024,
+              "p95": 2.3901599554353012
+            }
+          }
+        },
+        {
+          "algorithm": "PORS-S1 Keccak-256",
+          "profile": "S1-20-160-V2",
+          "workers": 1,
+          "keyGenWorkers": 6,
+          "iterations": 30,
+          "warmupIterations": 3,
+          "signatureBytes": {
+            "min": 3363,
+            "median": 3483,
+            "max": 3503
+          },
+          "parallelMatchesSerial": null,
+          "thermalStateBefore": "nominal",
+          "thermalStateAfter": "nominal",
+          "isLowPowerModeEnabled": false,
+          "currentRssBytes": 78708736,
+          "peakRssBytes": 80986112,
+          "allVerified": true,
+          "keyGenMs": 3724.316125,
+          "sign": {
+            "minMs": 236.282708,
+            "medianMs": 658.6886460000001,
+            "p95Ms": 2111.909,
+            "maxMs": 2454.042375
+          },
+          "verify": {
+            "minMs": 0.181833,
+            "medianMs": 0.2025415,
+            "p95Ms": 0.226375,
+            "maxMs": 0.227
+          },
+          "speedupVsBaseline": {
+            "sign": {
+              "median": 0.49967234443570474,
+              "p95": 0.16239300556984226
+            },
+            "verify": {
+              "median": 1.657376389530047,
+              "p95": 1.5921236885698509
+            }
+          }
+        },
+        {
+          "algorithm": "PORS-S1 Keccak-256",
+          "profile": "S1-20-160-V2",
+          "workers": 6,
+          "keyGenWorkers": 6,
+          "iterations": 30,
+          "warmupIterations": 3,
+          "signatureBytes": {
+            "min": 3363,
+            "median": 3483,
+            "max": 3503
+          },
+          "parallelMatchesSerial": true,
+          "thermalStateBefore": "nominal",
+          "thermalStateAfter": "nominal",
+          "isLowPowerModeEnabled": false,
+          "currentRssBytes": 78774272,
+          "peakRssBytes": 80986112,
+          "allVerified": true,
+          "keyGenMs": 3724.316125,
+          "sign": {
+            "minMs": 66.787334,
+            "medianMs": 169.5413965,
+            "p95Ms": 531.2835,
+            "maxMs": 621.701666
+          },
+          "verify": {
+            "minMs": 0.181917,
+            "medianMs": 0.217958,
+            "p95Ms": 0.248291,
+            "maxMs": 0.272917
+          },
+          "speedupVsBaseline": {
+            "sign": {
+              "median": 1.9412869469905543,
+              "p95": 0.6455296466011085
+            },
+            "verify": {
+              "median": 1.5401476431239047,
+              "p95": 1.451591076599635
+            }
+          }
+        }
+      ]
+    },
+    "sameHardwareModel": true,
+    "sameOsVersion": true,
+    "warnings": []
+  }
+}

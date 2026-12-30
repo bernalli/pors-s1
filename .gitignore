@@ -1,0 +1,12 @@
+**/target/
+__pycache__/
+.pytest_cache/
+*.pyc
+.build/
+.DS_Store
+contracts/out/
+contracts/out-osaka/
+contracts/cache/
+contracts/cache-osaka/
+/reference_c/test_pors_s1_c99
+/reference_c/test_pors_s1_c99_sanitize

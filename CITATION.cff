@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it using these metadata and include the commit hash you used."
+type: software
+title: "PORS-S1: Limited-Use Stateless Hash-Based Signatures"
+abstract: >-
+  PORS-S1 is a stateless hash-based signature scheme for bounded-use keys.
+  It combines PORS with an Octopus multiproof, WOTS+C, and XMSS. Reference
+  profiles include single-layer Keccak-256 and standalone SHA-256, with
+  two-layer SHA-256 hypertrees. The Keccak-256 S1-20-160-V2 profile uses
+  S = 1215, short_chains = 2, and top_digit_cap = 3. It reserves 489 WOTS+C
+  chain slots and fits 655 Keccak-f[1600] slots with two-block message hashing
+  and a full XMSS path in the specified 2^14-row L0 STARK budget. The
+  repository provides a specification, Rust implementations, verified active
+  C99 and Swift implementations, a reference 2-of-4 EVM account, known-answer
+  tests, and occupancy-model estimates. This is unaudited research software.
+authors:
+  - given-names: Samuele
+    family-names: Martinalli
+    alias: bernalli
+license: MIT
+repository-code: "https://github.com/bernalli/pors-s1"
+keywords:
+  - post-quantum
+  - hash-based signatures
+  - PORS
+  - WOTS+C
+  - STARK
